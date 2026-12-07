@@ -1,3 +1,4 @@
 ﻿ID evidência;ID teste;Data;Ambiente;Versão;Resultado;Arquivo
 EV-RES-01;Grupo de verificações complementares;2026-12-07;Laboratório didático local;Python 3.13.5 e Chromium 144.0.7559.96;22/22 verificações selecionadas aprovadas - resumo sem anexos originais;validacao-demonstrativa-2026-12-07.md
 EV-RES-02;Avaliação exploratória de usabilidade;2026-12-07;Interface pública estática;Versão pública avaliada em 07/12/2026;10 respostas voluntárias - CSAT 100% - sem UAT formal;avaliacao-participantes-2026-12-07.md
+EV-RES-03;CT01 a CT10 (duas rodadas);2026-12-07;Laboratório de estudo com ChatGPT em memória;Python 3.13.5;20 verificações aprovadas no modelo - repetibilidade não regressão;laboratorio-estudo-chatgpt-execucoes.csv
