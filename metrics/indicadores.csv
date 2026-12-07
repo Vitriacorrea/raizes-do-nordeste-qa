@@ -1,7 +1,8 @@
 ﻿Indicador;Definição;Fórmula;Meta;Método de coleta;Período;Resultado real;Evidência
-Taxa de defeitos;;;;;;;
-Cobertura de testes;;;;;;;
-Tempo de resposta;;;;;;;
-Disponibilidade;;;;;;;
-Satisfação do usuário;;;;;;;
-MTTR;;;;;;;
+Taxa de defeitos;;;Zero defeitos críticos (contagem - taxa a definir);;;;
+Cobertura de testes;;;100% de cobertura automatizada (denominador a definir);;;;
+Tempo de resposta - cardápio;;;≤ 1 s;;;;
+Tempo de resposta - pagamento simulado;;;≤ 5 s;;;;
+Disponibilidade;;;99,99% (janela a definir);;;;
+Satisfação do usuário;;;90% CSAT;;;;
+MTTR;;;1 h;;;;
