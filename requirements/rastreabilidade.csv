@@ -1,9 +1,9 @@
-﻿ID requisito;ID teste;Evidência prevista;Evidência real;Status
-;;;;
-;;;;
-;;;;
-;;;;
-;;;;
-;;;;
-;;;;
-;;;;
+﻿"ID critério de qualidade do Word (Q01–Q08; distinto do cadastro RF/RNF)";"Critério preliminar";"ID teste";"Evidência observada no modelo";"Arquivo";"Status"
+"Q01";"Sessão: aviso aos 60 s e prazo adicional de 15 s";"CT01 / CT02";"Aviso 60 s; fim 75 s";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Simulado"
+"Q02";"Impedir saída indevida do totem; registrar e alertar tentativa";"CT03";"Negação, log e alerta";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Simulado"
+"Q03";"Dados do cliente anterior não acessíveis após encerramento";"CT02";"Sessão vazia aos 75 s";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Simulado"
+"Q04";"Resposta do cardápio ≤ 1 s; definir condições";"CT05";"Cardápios A e B; sem latência de produto";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Parcial"
+"Q05";"Resposta do pagamento simulado ≤ 5 s; definir condições";"CT06";"Confirmação mock; sem latência de produto";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Parcial"
+"Q06";"Disponibilidade 99,99%; definir janela e escopo";"A definir";"Sem medição de disponibilidade";"";"Não medido"
+"Q07";"Uma única confirmação para o último item em disputa";"CT08";"Uma confirmação, uma falta de estoque";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Simulado"
+"Q08";"Ação restrita negada a perfil sem permissão, com auditoria";"CT04 / CT10";"Negação/permissão e log";"../evidence/laboratorio-estudo-chatgpt-execucoes.csv";"Simulado"
