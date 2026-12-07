@@ -1,0 +1,75 @@
+{
+  "executado_em_utc": "2026-12-07T23:31:45.904457+00:00",
+  "ambiente": "Chromium headless, protótipo HTML local, Playwright",
+  "chromium": "144.0.7559.96",
+  "escopo": "Verificações funcionais de interface e mock local; não equivalem a integração real, carga, segurança, UAT ou cobertura de código.",
+  "resultados": [
+    {
+      "id": "CT-01",
+      "cenario": "Checkout aprovado e estoque",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-02",
+      "cenario": "Resgate de pontos",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-03",
+      "cenario": "Recusa sem baixa de estoque",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-04",
+      "cenario": "Retry simulado e replay idempotente",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-05",
+      "cenario": "Conflito de estoque",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-06",
+      "cenario": "Mensagem de bloqueio sazonal simulada",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-08",
+      "cenario": "Opt-in independente e revogação",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-10",
+      "cenario": "Três viewports sem scroll horizontal",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-01",
+      "cenario": "Falha persistente sem nova cobrança",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-02",
+      "cenario": "Cinco canais no mesmo fluxo",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-09",
+      "cenario": "Checkout em três ações principais",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-03",
+      "cenario": "Compra sem adesão à fidelidade",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-04",
+      "cenario": "Separação de cardápio e estoque por unidade",
+      "resultado": "APROVADO"
+    }
+  ],
+  "total": 13,
+  "aprovados": 13
+}
