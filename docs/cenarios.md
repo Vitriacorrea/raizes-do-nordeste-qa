@@ -45,4 +45,4 @@ python -m playwright install chromium
 python testar.py
 ```
 
-O script original grava em `evidencias/` e substitui o relatório local de mesmo nome. Para preservar os arquivos históricos, use a [suíte atual](../README.md#executar-localmente) no diretório principal.
+A versão atual do executor Python grava cada nova execução em `resultados-locais/python-<identificador UTC>/`, sem sobrescrever os relatórios históricos, e retorna código de saída 1 se houver falhas. Para reproduzir exatamente a versão registrada antes dessa alteração, consulte o [script no commit de 15/12](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/blob/db7a6aa1a93d03dc51dfbbe8ed4082532faf95ca/testar.py) e execute-o somente em uma cópia isolada. A execução recomendada para o protótipo atual continua sendo a [suíte JavaScript](../README.md#executar-localmente). A alteração do executor não constitui uma nova execução da suíte.
