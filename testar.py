@@ -2,7 +2,9 @@ from pathlib import Path
 import json, datetime
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parent
-OUT=ROOT/'evidencias'; OUT.mkdir(exist_ok=True)
+RUN_ID=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+OUT=ROOT/'resultados-locais'/('python-'+RUN_ID)
+OUT.mkdir(parents=True,exist_ok=False)
 results=[]
 def check(id,desc,fn):
     try: fn(); results.append({'id':id,'cenario':desc,'resultado':'APROVADO'})
@@ -53,3 +55,4 @@ with sync_playwright() as p:
     version=browser.version; browser.close()
 report={'executado_em_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'ambiente':'Chromium headless, protótipo HTML local, Playwright','chromium':version,'escopo':'Verificações funcionais de interface e mock local; não equivalem a integração real, carga, segurança, UAT ou cobertura de código.','resultados':results,'total':len(results),'aprovados':sum(x['resultado']=='APROVADO' for x in results)}
 (OUT/'resultado-testes.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(report,ensure_ascii=False,indent=2))
+raise SystemExit(0 if report['aprovados'] == report['total'] else 1)
