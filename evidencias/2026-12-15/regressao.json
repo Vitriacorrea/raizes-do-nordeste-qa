@@ -1,0 +1,74 @@
+{
+  "executado_em_utc": "2026-12-15T13:48:12.994Z",
+  "ambiente": "Edge 158.0.4370.61",
+  "escopo": "Interface local com pagamento simulado",
+  "resultados": [
+    {
+      "id": "CT-01",
+      "cenario": "Aprovação e baixa de estoque",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-02",
+      "cenario": "Resgate de pontos no totem",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-03",
+      "cenario": "Recusa na web sem baixa",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-04",
+      "cenario": "Repetição com a mesma chave",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-05",
+      "cenario": "Último bolo esgotado em Fortaleza",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-06",
+      "cenario": "Mensagem de sazonalidade",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-08",
+      "cenario": "Consentimento de marketing independente",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-09",
+      "cenario": "Três ações após o carrinho",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "CT-10",
+      "cenario": "Quatro larguras e acesso ao pagamento",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-01",
+      "cenario": "Pendência sem novo resultado",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-02",
+      "cenario": "Registro dos cinco canais",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-03",
+      "cenario": "Compra sem fidelidade",
+      "resultado": "APROVADO"
+    },
+    {
+      "id": "LAB-04",
+      "cenario": "Isolamento entre lojas",
+      "resultado": "APROVADO"
+    }
+  ],
+  "total": 13,
+  "aprovados": 13
+}

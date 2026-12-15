@@ -1,0 +1,49 @@
+[
+  {
+    "timestamp": "2026-12-15T12:58:25.185Z",
+    "event": "CHECKOUT_PREPARED",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "6e518523-b9bd-46a6-ba94-e3cbd3c5dd53",
+    "idempotency_key": "8cd49389-c4f7-4e39-90d5-63cee7c9a17b"
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.251Z",
+    "event": "PAYMENT_MOCK_HTTP_504",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "6e518523-b9bd-46a6-ba94-e3cbd3c5dd53",
+    "attempt": 1,
+    "idempotency_key": "8cd49389-c4f7-4e39-90d5-63cee7c9a17b",
+    "simulated": true
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.251Z",
+    "event": "PAYMENT_MOCK_HTTP_504",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "6e518523-b9bd-46a6-ba94-e3cbd3c5dd53",
+    "attempt": 2,
+    "idempotency_key": "8cd49389-c4f7-4e39-90d5-63cee7c9a17b",
+    "simulated": true
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.252Z",
+    "event": "PAYMENT_RESULT",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "6e518523-b9bd-46a6-ba94-e3cbd3c5dd53",
+    "status": "CONFIRMADO",
+    "idempotency_key": "8cd49389-c4f7-4e39-90d5-63cee7c9a17b",
+    "simulated": true
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.317Z",
+    "event": "IDEMPOTENT_REPLAY",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "6e518523-b9bd-46a6-ba94-e3cbd3c5dd53",
+    "idempotency_key": "8cd49389-c4f7-4e39-90d5-63cee7c9a17b",
+    "status": "CONFIRMADO"
+  }
+]

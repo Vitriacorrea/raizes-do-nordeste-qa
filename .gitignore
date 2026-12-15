@@ -1,0 +1,4 @@
+node_modules/
+resultados-locais/
+__pycache__/
+.venv/

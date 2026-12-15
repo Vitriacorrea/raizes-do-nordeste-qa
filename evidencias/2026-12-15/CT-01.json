@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-12-15T12:58:24.194Z",
+    "event": "CHECKOUT_PREPARED",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "5e24757f-3dc6-4fc7-9e7f-f404bb25b047",
+    "idempotency_key": "009bc338-28d3-421a-83b1-45f2426e93c4"
+  },
+  {
+    "timestamp": "2026-12-15T12:58:24.391Z",
+    "event": "PAYMENT_RESULT",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "5e24757f-3dc6-4fc7-9e7f-f404bb25b047",
+    "status": "CONFIRMADO",
+    "idempotency_key": "009bc338-28d3-421a-83b1-45f2426e93c4",
+    "simulated": true
+  }
+]

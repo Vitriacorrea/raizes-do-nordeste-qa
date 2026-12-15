@@ -1,0 +1,39 @@
+[
+  {
+    "timestamp": "2026-12-15T12:58:25.898Z",
+    "event": "BLOCKED_BY_LGPD_POLICY",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "fed2a00e-4ab8-44f7-a9a1-7c48a7c28710"
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.954Z",
+    "event": "CONSENTIMENTO_MARKETING",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "2cdc4ab5-1241-43c4-b7ad-2003b664029a",
+    "consentimento": true
+  },
+  {
+    "timestamp": "2026-12-15T12:58:25.994Z",
+    "event": "CAMPAIGN_ALLOWED",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "a5b98233-f21d-41e3-846c-56b146bf9a70"
+  },
+  {
+    "timestamp": "2026-12-15T12:58:26.058Z",
+    "event": "CONSENTIMENTO_MARKETING",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "3bd36a16-3ca5-481c-a4bb-b84446118139",
+    "consentimento": false
+  },
+  {
+    "timestamp": "2026-12-15T12:58:26.094Z",
+    "event": "BLOCKED_BY_LGPD_POLICY",
+    "channel": "APP",
+    "unidade_id": "REC-01",
+    "correlation_id": "aa5ffd2c-4da1-41c5-9c5e-ad73cbf6d432"
+  }
+]

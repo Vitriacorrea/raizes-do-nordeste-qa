@@ -1,0 +1,13 @@
+{
+  "name": "raizes-do-nordeste-qa",
+  "private": true,
+  "scripts": {
+    "test": "node tests/checkout.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.1"
+  }
+}
