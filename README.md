@@ -58,6 +58,12 @@ Para usar o Microsoft Edge já instalado no Windows, execute `$env:QA_BROWSER = 
 | 15/12 · Edge e Node.js · rodada inicial | 13/13 | [Relatório](evidencias/2026-12-15/resultado-testes.json) · [Logs e imagens](evidencias/2026-12-15/) |
 | 07/12 · Chromium e Python | 13/13 | [Relatório original](evidencias/resultado-testes.json) · [Suíte original](testar.py) |
 
+## Histórico e escopo das evidências
+
+O histórico preserva etapas preliminares de documentação e experimentação. O commit [`602112c`](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/commit/602112cd1239e0e64342accd44fd1c353747ff3c) registrou duas rodadas de dez casos executados em um modelo de estudo com ChatGPT. Esses resultados não equivalem aos testes automatizados do protótipo atual. O commit [`6aa60b6`](https://github.com/Vitriacorrea/raizes-do-nordeste-qa/commit/6aa60b65a30ea39cd475c0d2d56142e48ea29072) retirou os materiais preliminares da versão publicada, preservando seu registro no histórico.
+
+Os resultados de 13/13 apresentados neste README correspondem exclusivamente às execuções documentadas das suítes locais de Python/Playwright e Node.js/Playwright, vinculadas na tabela acima. A distinção entre essas evidências descreve o escopo dos testes, não constitui uma declaração de autoria integral ou de ausência de assistência de IA.
+
 ## Limites da validação
 
 Os testes usam dados sintéticos e um simulador em memória. As respostas 409 e 504 são eventos locais. A taxa de aprovação se refere aos cenários executados. Cobertura de código, concorrência entre servidores, autenticação, desempenho sob carga e disponibilidade mensal exigem outras medições. Nenhum pagamento real é processado.
