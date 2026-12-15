@@ -4,7 +4,7 @@
 
 **O que acontece com o estoque quando o cliente tenta pagar de novo?** Este laboratório testa o checkout de uma rede fictícia de franquias. O fluxo permite simular uma falha, repetir a transação e conferir se houve apenas uma baixa de estoque.
 
-Projeto de portfólio de **Vitória Flach Corrêa**, desenvolvido a partir do estudo de caso de Qualidade de Software do curso de Análise e Desenvolvimento de Sistemas da UNINTER.
+Este laboratório integra meu portfólio acadêmico e tem como base o estudo de caso de Qualidade de Software do curso de Análise e Desenvolvimento de Sistemas da UNINTER.
 
 | Última execução local · 15/12/2026 | Canais | Larguras de tela |
 | --- | --- | --- |
